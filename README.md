@@ -95,8 +95,6 @@ python cyber_login.py
 
 - 🌐 Web Version (React + FastAPI)
 - 📁 Secure File Transfer
-- 🎤 Voice Communication
-- 📹 Video Calling
 - 🔑 RSA Key Exchange
 - ☁️ Cloud Deployment
 - 📱 Mobile Version
@@ -120,7 +118,7 @@ python cyber_login.py
 ### DEPURU GURU HRITHIK KUMAR
 
 
-Cybersecurity Enthusiast • Python Developer • Secure Systems Builder
+Cybersecurity Enthusiast 
 
 ---
 
@@ -133,7 +131,6 @@ The goal of the project is to combine:
 - encryption
 - networking
 - authentication
-- futuristic UI/UX
 
 into a single real-world desktop application.
 
