@@ -117,7 +117,8 @@ python cyber_login.py
 
 # 👨‍💻 Author
 
-### Hrithik Sai
+### DEPURU GURU HRITHIK KUMAR
+
 
 Cybersecurity Enthusiast • Python Developer • Secure Systems Builder
 
